@@ -1,0 +1,125 @@
+# .NET build outputs
+bin/
+obj/
+out/
+
+# User-specific files
+*.user
+*.userosscache
+*.suo
+*.sln.docstates
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio files
+.vs/
+*.code-workspace
+.idea/
+
+# Rider IDE
+.idea/
+*.sln.iml
+
+# NuGet packages
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+!**/[Pp]ackages/repositories.config
+
+# Test Results
+[Tt]est[Rr]esult*/
+*.trx
+*.coverage
+*.coveragexml
+
+# Databases and data files
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.mdf
+*.ldf
+*.ndf
+
+# Local development settings - NEVER commit these
+appsettings.Development.json
+appsettings.Local.json
+appsettings.*.local.json
+local.settings.json
+secrets.json
+.env
+.env.*
+!.env.example
+
+# User secrets
+secrets/
+**/secrets/
+
+# SSL certificates
+*.pfx
+*.p12
+*.pem
+*.key
+*.crt
+*.cer
+
+# Publish output
+publish/
+**/wwwroot/dist/
+
+# Azure Functions
+local.settings.json
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Logs
+*.log
+nlog-*.log
+logs/
+
+# Backup files
+*.bak
+*.tmp
+*.temp
+~$*
+
+# JetBrains Rider
+*.sln.iml
+
+# NuGet Config with custom sources
+NuGet.Config
+
+# Testing
+coverage/
+*.coverage
+
+# Docker
+.docker/
+
+# Misc
+nul
+*.cache

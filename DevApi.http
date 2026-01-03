@@ -1,0 +1,6 @@
+@DevApi_HostAddress = http://localhost:5077
+
+GET {{DevApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
